@@ -1,2 +1,5 @@
-
 UCO_ML_AI-master/
+venv/
+.venv/
+__pycache__/
+*.zip
